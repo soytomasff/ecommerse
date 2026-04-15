@@ -2,8 +2,10 @@ import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-favorite',
-  imports: [],
-  template: ` <p>favorite works!</p> `,
-  styles: ``,
+  standalone: true,
+  template: `
+    <h2>Favoritos</h2>
+    <p>Aquí van tus productos favoritos.</p>
+  `
 })
 export class Favorite {}
